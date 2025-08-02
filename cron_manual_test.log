@@ -1,0 +1,11 @@
+/Users/billmini/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+[2025-08-01 11:34:21] [INFO] === 開始檢查法案 ===
+[2025-08-01 11:34:21] [INFO] 已發送法案數量: 7
+[2025-08-01 11:34:21] [INFO] 正在從 Congress API 抓取法案資料...
+[2025-08-01 11:34:22] [INFO] ✅ Resolution passed: 119-SRES-349 - resolution agreed
+[2025-08-01 11:34:22] [INFO] 找到 1 個已成法法案
+[2025-08-01 11:34:22] [INFO] 已發送過: 119-SRES-349
+[2025-08-01 11:34:22] [INFO] 沒有新的法案需要推送
+[2025-08-01 11:34:23] [INFO] ✅ Telegram 訊息發送成功
+[2025-08-01 11:34:23] [INFO] ✅ 等待狀態通知發送成功

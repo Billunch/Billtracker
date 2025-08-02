@@ -1,0 +1,4 @@
+0 9 * * * curl http://localhost:10000/trigger
+0 18 * * * curl http://localhost:10000/trigger
+0 22 * * * curl http://localhost:10000/trigger
+0 2 */5 * * python3 /Users/billmini/Billtracker-Auto-trigger/BillTracker-Cursor/clear_sent_bills.py
